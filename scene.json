@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "scene",
+  "generation": {
+    "width": 960,
+    "height": 736,
+    "output_width": 960,
+    "output_height": 720,
+    "frames": 56,
+    "steps": 20,
+    "seed": 509601,
+    "sampler": "res_multistep",
+    "scheduler": "beta",
+    "ref_image_size": "match"
+  },
+  "images": [
+    {
+      "file": "character.png",
+      "role": "替换角色 / 面部、发型、服装、体型与标志性细节"
+    },
+    {
+      "file": "scene.png",
+      "role": "Setting only"
+    }
+  ],
+  "videos": [
+    {
+      "file": "clean.mp4",
+      "role": "Performance only",
+      "use_audio": false
+    }
+  ],
+  "audios": [],
+  "prompt": "subject_definitions:\n<Subject 1> uses the face, hair and costume of <Picture 1>. <Picture 2> defines the entire setting. <Video 1> provides the solo performance.\nsummary:\nRender the performer in the new setting in one continuous locked shot.\nretention_analysis:\nMatch head size, framing, gaze, blinks, mouth opening, wrist paths, finger gestures and timing in <Video 1>. Discard the solid input backdrop and color spill.\ndetailed_description:\n[Shot 1] Keep geometry and lighting of <Picture 2> stable through all movement, including gaps between fingers and hair. Match occlusions and contact shadows. Preserve expression changes and gesture peaks.\noverall_soundscape:\nSilence.\nnon_diegetic_music:\nN/A"
+}

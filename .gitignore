@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env*
+jobs/
+*.mp4
+*.png
+*.jpg
+*.wav
+*.pem
+*.key
+*.safetensors

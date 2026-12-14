@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "name": "swap",
+  "generation": {
+    "width": 960,
+    "height": 736,
+    "output_width": 960,
+    "output_height": 720,
+    "frames": 56,
+    "steps": 20,
+    "seed": 509601,
+    "sampler": "res_multistep",
+    "scheduler": "beta",
+    "ref_image_size": "match"
+  },
+  "images": [
+    {
+      "file": "character.png",
+      "role": "替换角色 / 面部、发型、服装、体型与标志性细节"
+    }
+  ],
+  "videos": [
+    {
+      "file": "motion.mp4",
+      "role": "源镜头 / 表演、节奏、运镜、场景与光线",
+      "use_audio": false
+    }
+  ],
+  "audios": [],
+  "prompt": "subject_definitions:\n<Subject 1> is the replacement character from <Picture 1>. Follow the character reference for face, hair, costume, body proportions and distinguishing details. <Video 1> is the source shot. The main visible person in that shot is the only replacement target.\nsummary:\nReplace the target person's full visible appearance with <Subject 1> while following the original shot.\nretention_analysis:\n<Picture 1>: preserve the replacement character's identity, hair, outfit and distinctive features across all frames.\n<Video 1>: preserve the staging, background, lighting, composition, camera movement, performance timing and appearance of any unselected people. Replace only the designated person's appearance.\ndetailed_description:\n[Shot 1] Recreate the single shot with <Subject 1> at the source person's position. Follow the source person's eye line, head turns, body poses, gestures, expressions and occlusion timing. Maintain the original framing and shot rhythm. Light the replacement character to match the surroundings while keeping the face, hairstyle and costume consistent with the reference. Respect object contact, depth, foreground occlusion and the source camera perspective.\noverall_soundscape:\nSilence.\nnon_diegetic_music:\nN/A"
+}
